@@ -64,4 +64,4 @@ async def on_message(message):
 
         await message.channel.send(reply)
 
-client.run("MTQ4NDU5MjEyNDYxOTEzMzE0MA.Gvw5pH.D00yw532Zt2Skz3WlmKv4atNxySD9GD6VqHXN8")
+client.run("bot token here")
